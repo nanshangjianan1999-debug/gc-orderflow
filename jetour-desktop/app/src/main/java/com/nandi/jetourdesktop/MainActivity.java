@@ -100,6 +100,12 @@ public class MainActivity extends Activity {
         Button refresh = bigButton("刷新金价");
         refresh.setOnClickListener(v -> fetchGold());
         right.addView(refresh);
+        Button about = bigButton("关于");
+        about.setOnClickListener(v -> new AlertDialog.Builder(this)
+            .setTitle("关于淑楠桌面")
+            .setMessage("淑楠桌面\n作者：楠哥\n捷途山海 L7 Plus 车机桌面，空调接原车空调。")
+            .setPositiveButton("知道了", null).show());
+        right.addView(about);
         cards.addView(right, new LinearLayout.LayoutParams(0, -1, 1f));
 
         // 底部 Dock
